@@ -1,5 +1,10 @@
 # Pro DoubleClick
 
+> [!CAUTION]
+> **Deprecated:** Development on this repository is discontinued. Please visit [Two Taps](https://github.com/pranavxmeta/twotaps), which is the successor with additional features.
+
+___
+
 <img src="assets\Screenshot01.png" alt="ScreenShot 01" />
 
 ## 👋 Intro
@@ -28,18 +33,6 @@ Designed with minimalist UI yet packed with customization. Save time, maximize y
 </ul>
 
 > By default search engines like Google & DuckDuckGo are already set under settings (links open in new background tab). User can also override this default settings.
-
-## 📲 Installation
-
->[!WARNING]
->Pro DoubleClick is intended to provide fluid browsing experience to the user. By installing this extension as a user you acknowledge and accept full responsibility for any risks and liability.
->
->For Security reasons, it is highly recommended to disable (from browser menu) this extension on sensitive and secure domains (financial services or payment gateways)
-
-Download the Pro DoubleClick extension on your Desktop & Mobile:
-
-[<img alt="Get it from Microsoft Edge" src="assets/msedgeInstall.png" width="180">](https://microsoftedge.microsoft.com/addons/detail/pro-doubleclick/pgbkdhcaloojlampecdjnmpdffkkjkob)
-
 
 ## 🔒 Privacy & Security
 
